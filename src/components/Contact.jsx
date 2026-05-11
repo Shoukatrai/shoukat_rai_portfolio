@@ -116,7 +116,7 @@ export default function Contact() {
 
             <div className="pt-6 flex items-center gap-3 text-gray-600 dark:text-gray-400">
               <FaEnvelope className="text-indigo-600" />
-              <span>shoukat.dev@example.com</span>
+              <span>raishoukat033@gmail.com</span>
             </div>
           </motion.div>
 
