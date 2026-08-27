@@ -4,23 +4,36 @@ import Image from "next/image";
 
 const projectsData = [
   {
-    title: "Food Delivery App",
-    description: "A scalable food delivery platform with real-time tracking and secure payments. Built during MERN stack training at Saylani.",
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop",
-    link: "https://saylani-papa.netlify.app/",
-    tech: ["React.js", "Node.js", "MongoDB", "Cloudinary"],
+    title: "EduLearn AI - Smart Learning & Course Platform",
+    description:
+      "An AI-powered smart learning platform featuring role-based dashboards, real-time course management, and intelligent AI assistance to enhance the student learning experience.",
+    image:
+      "https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=600&auto=format&fit=crop",
+    link: "https://your-edulearn-link.com", // Yahan apna live link ya GitHub link dal dein
+    tech: [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "FastAPI",
+      "Google GenAI",
+      "PostgreSQL",
+    ],
   },
   {
     title: "Ecommerce Plant Store",
-    description: "A modern, mobile-friendly interface for plant shopping with dynamic product filtering and cart functionality.",
-    image: "https://images.unsplash.com/photo-1485955900006-10f4d324d411?q=80&w=600&auto=format&fit=crop",
+    description:
+      "A modern, mobile-friendly interface for plant shopping with dynamic product filtering and cart functionality.",
+    image:
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?q=80&w=600&auto=format&fit=crop",
     link: "https://shoukatrai.github.io/e-plantShopping/",
     tech: ["React.js", "Tailwind CSS", "Framer Motion"],
   },
   {
     title: "Interactive Quiz App",
-    description: "Real-time quiz application featuring Firebase authentication and interactive scoring systems.",
-    image: "https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?q=80&w=600&auto=format&fit=crop",
+    description:
+      "Real-time quiz application featuring Firebase authentication and interactive scoring systems.",
+    image:
+      "https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?q=80&w=600&auto=format&fit=crop",
     link: "#",
     tech: ["JavaScript", "Firebase", "CSS3"],
   },
@@ -28,11 +41,13 @@ const projectsData = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 bg-gray-50 dark:bg-gray-800/50 transition-colors">
+    <section
+      id="projects"
+      className="py-20 bg-gray-50 dark:bg-gray-800/50 transition-colors"
+    >
       <div className="max-w-7xl mx-auto px-6">
-        
         {/* Section Header */}
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
@@ -43,7 +58,8 @@ export default function Projects() {
             My Featured <span className="text-indigo-600">Projects</span>
           </h2>
           <p className="mt-4 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            A collection of web applications I have built, showcasing my expertise in the MERN stack and modern frontend development.
+            A collection of web applications I have built, showcasing my
+            expertise in the MERN stack and modern frontend development.
           </p>
         </motion.div>
 
