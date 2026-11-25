@@ -61,7 +61,7 @@ export default function Hero() {
               <FaArrowRight className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a
-              href="/Shoukat_Rai_Resume.pdf"
+              href="/Shoukat_Web_Developer.pdf"
               download
               className="inline-flex items-center gap-2 border-2 border-indigo-600 text-indigo-700 dark:text-indigo-400 px-8 py-3.5 rounded-2xl hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-900/70 transition font-semibold"
             >
@@ -81,7 +81,7 @@ export default function Hero() {
 
           <div className="relative w-72 h-72 md:w-[400px] md:h-[400px] rounded-full border-[10px] border-white dark:border-gray-900 p-3 shadow-2xl overflow-hidden bg-white dark:bg-gray-800">
             <Image
-              src="/1775076952022.jpg"
+              src="/Confident Professional in Navy Suit.png"
               alt="Shoukat Rai - MERN Stack Developer trained at Saylani"
               fill
               className="object-cover rounded-full group-hover:scale-105 transition-transform duration-500"

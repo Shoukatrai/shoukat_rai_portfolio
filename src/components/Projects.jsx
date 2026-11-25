@@ -8,11 +8,11 @@ const projectsData = [
     description:
       "An AI-powered smart learning platform featuring role-based dashboards, real-time course management, and intelligent AI assistance to enhance the student learning experience.",
     image:
-      "https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=600&auto=format&fit=crop",
-    link: "https://edulearn-ruddy.vercel.app/", // Yahan apna live link ya GitHub link dal dein
+      "/Gemini_Generated_Image_ce2gtpce2gtpce2g.jpeg",
+    link: "https://edulearn-ruddy.vercel.app/",
     tech: [
       "Next.js",
-      "React",
+      "Typescript",
       "Tailwind CSS",
       "FastAPI",
       "Google GenAI",
