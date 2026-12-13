@@ -158,7 +158,7 @@ export default function Hero() {
           <div className="relative p-1.5 rounded-full bg-gradient-to-tr from-indigo-600 via-violet-500 to-cyan-400 shadow-2xl">
             <div className="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[390px] lg:h-[390px] rounded-full overflow-hidden bg-gray-100 dark:bg-gray-900 border-4 border-white dark:border-gray-950">
               <Image
-                src="/profile.png"
+                src="/shoukat2.png"
                 alt="Shoukat Rai - MERN Stack Developer"
                 fill
                 className="object-cover object-top rounded-full group-hover:scale-105 transition-transform duration-700 ease-out"
