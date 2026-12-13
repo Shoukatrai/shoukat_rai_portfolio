@@ -27,7 +27,7 @@ export const metadata = {
   authors: [{ name: "Shoukat Rai" }],
   creator: "Shoukat Rai",
   icons: {
-    icon: "/favicon.ico",
+    icon: "/favicon.svg",
   },
 
   // WhatsApp / Facebook / LinkedIn Preview
