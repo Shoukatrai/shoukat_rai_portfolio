@@ -19,7 +19,7 @@ const certifications = [
     issueDate: "May 27, 2025",
     credentialId: "173QSKMHKJLN",
     verifyUrl: "https://coursera.org/verify/173QSKMHKJLN",
-    fileUrl: "/certificates/Developing Front-End Apps with React_2.pdf",
+    fileUrl: "/certificates/Developing Front-End Apps with React.pdf",
     skills: ["React.js", "JSX", "Hooks", "State Management", "Frontend"],
   },
   {
