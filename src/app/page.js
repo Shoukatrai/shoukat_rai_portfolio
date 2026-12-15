@@ -1,4 +1,5 @@
 import About from "@/components/About";
+import CertificationsSection from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
@@ -13,6 +14,7 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
+      <CertificationsSection />
       <Contact />
       <footer className="py-8 text-center border-t dark:border-gray-800 text-gray-500">
         © {new Date().getFullYear()} Shoukat Rai | Built with Next.js
